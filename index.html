@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name - Portfolio</title>
+  <style>
+    /* Global styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom right, #111827, #1e3a8a, #6d28d9);
+      color: white;
+    }
+    a { text-decoration: none; }
+    section { padding: 80px 20px; min-height: 100vh; }
+    h1, h2, h3 { margin: 0; }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+    nav h1 { font-size: 20px; font-weight: bold; }
+    nav ul { display: flex; list-style: none; margin: 0; padding: 0; }
+    nav ul li { margin-left: 20px; }
+    nav ul li a {
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    nav ul li a.active, nav ul li a:hover {
+      background: rgba(255,255,255,0.1);
+      color: #93c5fd;
+    }
+
+    /* Home Section */
+    #home {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    #home .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: linear-gradient(to right, #3b82f6, #9333ea);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn-primary {
+      background: linear-gradient(to right, #3b82f6, #9333ea);
+      color: white;
+    }
+    .btn-primary:hover { opacity: 0.9; transform: scale(1.05); }
+    .btn-outline {
+      border: 2px solid white;
+      color: white;
+    }
+    .btn-outline:hover { background: white; color: black; }
+
+    /* Cards */
+    .card {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+    .card:hover { background: rgba(255,255,255,0.2); transform: scale(1.02); }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      gap: 20px;
+    }
+    .grid-2 { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+
+    /* Contact form */
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: none;
+      background: rgba(255,255,255,0.1);
+      color: white;
+    }
+    form input:focus, form textarea:focus {
+      outline: 2px solid #3b82f6;
+    }
+    form button { width: 100%; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Your Name</h1>
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="avatar">YN</div>
+    <h1>Hello, I'm <span style="color:#93c5fd;">Your Name</span></h1>
+    <p>Computer Science Engineering Student & Aspiring Software Developer</p>
+    <p>Passionate about building innovative solutions. Currently pursuing B.Sc in CSE at Green University of Bangladesh.</p>
+    <div>
+      <a href="#contact" class="btn btn-primary">Get In Touch</a>
+      <a href="resume.pdf" download class="btn btn-outline">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>B.Sc in CSE</h3>
+      <p>Green University of Bangladesh</p>
+      <p>CGPA: 3.29 | 2022 - Present</p>
+    </div>
+    <div class="card">
+      <h3>HSC in Science</h3>
+      <p>Govt. Murapara College</p>
+      <p>GPA: 4.92 | 2020</p>
+    </div>
+    <div class="card">
+      <h3>SSC in Science</h3>
+      <p>H.R Model High School</p>
+      <p>GPA: 4.67 | 2018</p>
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section id="research">
+    <h2>Research</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Machine Learning in Healthcare</h3>
+        <p>Developing predictive models for early disease detection.</p>
+      </div>
+      <div class="card">
+        <h3>IoT Security Framework</h3>
+        <p>Designing a security framework for IoT devices to prevent attacks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid grid-2">
+      <div class="card"><h3>E-Commerce Web App</h3><p>React + Node.js + MongoDB</p></div>
+      <div class="card"><h3>ML Prediction Model</h3><p>Python + scikit-learn</p></div>
+      <div class="card"><h3>Mobile UI/UX Design</h3><p>Figma + React Native</p></div>
+      <div class="card"><h3>DBMS Project</h3><p>MySQL + PHP</p></div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <h3>Technical Skills</h3>
+      <p>JavaScript, Python, Java, C++, PHP, React, Node.js, MongoDB</p>
+    </div>
+    <div class="card">
+      <h3>Soft Skills</h3>
+      <p>Problem Solving, Teamwork, Leadership, Communication</p>
+    </div>
+    <div class="card">
+      <h3>Extracurricular</h3>
+      <p>President - Programming Club | Debate Team Member</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <!-- JS for nav + form -->
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    // Active nav highlight on scroll
+    window.addEventListener('scroll', () => {
+      let fromTop = window.scrollY + 100;
+      document.querySelectorAll('nav a').forEach(link => {
+        let section = document.querySelector(link.getAttribute('href'));
+        if (section.offsetTop <= fromTop && section.offsetTop + section.offsetHeight > fromTop) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    });
+
+    // Contact form
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("Message sent successfully!");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
